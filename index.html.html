@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Festival de Viña del Mar 2027 | Edición 66</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">VIÑA 2027</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="historia.html">Historia y Escenario</a></li>
+        <li><a href="premios.html">Gaviotas y Parrilla</a></li>
+        <li><a href="juego.html">Juego de Tarjetas</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- PORTADA CON EFECTO KEN BURNS -->
+  <section class="hero">
+    <img src="assets/foto1.jpeg" alt="Logo oficial Viña 2027" class="hero-bg" />
+    <div class="hero-content">
+      <span class="badge">Edición N° 66 • 22 al 27 de Febrero</span>
+      <h1>El Festival Latino Más Grande del Mundo</h1>
+      <p>
+        Desde 1960, la Quinta Vergara reúne música, humor y emoción frente al temido "Monstruo".
+        Explora su evolución histórica, sus trofeos y pon a prueba tus conocimientos.
+      </p>
+      <div class="btn-group">
+        <a href="historia.html" class="btn btn-primary">Explorar Historia</a>
+        <a href="juego.html" class="btn btn-outline">Jugar Trivia de Tarjetas</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO PROMOCIONAL -->
+  <section class="container reveal">
+    <div style="text-align: center; margin-bottom: 1.5rem;">
+      <h2 class="section-title">Camino a Viña 2027</h2>
+      <p style="color: var(--text-muted);">Revive la esencia del certamen y conoce los adelantos de esta nueva edición.</p>
+    </div>
+    <div class="video-box reveal-zoom">
+      <video controls poster="assets/foto1.jpeg">
+        <source src="assets/video_1.mp4" type="video/mp4" />
+        Tu navegador no soporta la reproducción de video.
+      </video>
+    </div>
+  </section>
+
+  <!-- COMPARADOR INTERACTIVO ANTES Y DESPUÉS -->
+  <section class="container reveal">
+    <div class="compare-wrapper">
+      <h2 class="section-title">La Transformación de la Quinta Vergara</h2>
+      <p style="color: var(--text-muted);">
+        Desliza la barra central para comparar los orígenes en 1960 con el moderno anfiteatro actual.
+      </p>
+
+      <div class="compare-container">
+        <!-- Imagen Después (Actualidad) -->
+        <img src="assets/foto2.jpg" alt="Escenario actual Quinta Vergara" class="compare-img" />
+        <!-- Imagen Antes (1960) -->
+        <img src="assets/foto7.jpg" alt="Escenario antiguo Viña 1960" class="compare-img compare-before" id="beforeImg" />
+
+        <div class="compare-slider-line" id="sliderLine"></div>
+        <div class="compare-handle" id="sliderHandle">↔</div>
+        <input type="range" min="0" max="100" value="50" class="compare-range" id="compareRange" aria-label="Comparar antes y después" />
+      </div>
+
+      <div class="compare-labels">
+        <span>◀ 1960: Tarima y sillas de madera</span>
+        <span>Actualidad: Arco LED y 15.000 espectadores ▶</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCESO A SUBPÁGINAS -->
+  <section class="container reveal" style="text-align: center;">
+    <img src="assets/ilustracion.svg" alt="Ilustración festival" style="width: 140px; border-radius: 50%; margin-bottom: 1rem;" />
+    <h2 class="section-title">Recorre las Secciones del Festival</h2>
+    <p style="color: var(--text-muted); max-width: 650px; margin: 0 auto 2rem;">
+      Navega por nuestras subpáginas temáticas para leer los reportajes completos sobre la Quinta Vergara, sus animadores, las Gaviotas y la parrilla 2027.
+    </p>
+    <div class="btn-group">
+      <a href="historia.html" class="btn btn-outline">1. Festival, Escenario y Animadores</a>
+      <a href="premios.html" class="btn btn-outline">2. Premios, Fechas y Parrilla 2027</a>
+      <a href="juego.html" class="btn btn-primary">3. Desafío del Monstruo (Juego)</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Proyecto Web Festival de Viña del Mar 2027 • Desarrollado para GitHub Pages</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juego de Tarjetas | Desafío Viña 2027</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">VIÑA 2027</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="historia.html">Historia y Escenario</a></li>
+        <li><a href="premios.html">Gaviotas y Parrilla</a></li>
+        <li><a href="juego.html" class="active">Juego de Tarjetas</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <span class="badge">Zona Interactiva</span>
+    <h1 class="section-title">Desafío del Monstruo: Juego de Tarjetas</h1>
+    <p style="color: var(--text-muted); max-width: 700px; margin: 0 auto;">
+      Gira cada tarjeta, responde las preguntas basadas en los reportajes del Festival y consigue la Gaviota de Platino.
+    </p>
+  </section>
+
+  <main class="container" style="padding-top: 1rem;">
+    <div class="game-hud">
+      <div class="score-pill">Puntaje: <span id="scoreVal">0 pts</span></div>
+      <div id="progressVal" style="font-weight: 600; color: var(--accent);">0/8 tarjetas | Premio: Público de Galería</div>
+      <button id="resetGameBtn" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Reiniciar Partida</button>
+    </div>
+
+    <div class="cards-grid" id="cardsGrid">
+      <!-- Las tarjetas se generan automáticamente desde main.js -->
+    </div>
+  </main>
+
+  <footer>
+    <p>Proyecto Web Festival de Viña del Mar 2027 • Desarrollado para GitHub Pages</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
